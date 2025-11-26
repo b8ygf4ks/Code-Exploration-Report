@@ -1,0 +1,11 @@
+Input Sentence: This the the first test sentence.
+3-grams: [('This', 'the', 'the'), ('the', 'the', 'first'), ('the', 'first', 'test'), ('first', 'test', 'sentence'), ('test', 'sentence', '.')]
+
+Input Sentence: Hello world this is NLP
+2-grams: [('Hello', 'world'), ('world', 'this'), ('this', 'is'), ('is', 'NLP')]
+
+Input Sentence: Welcome to the code analysis.
+1-grams: [('Welcome',), ('to',), ('the',), ('code',), ('analysis',), ('.',)]
+
+Input Sentence: Is this a sentence?
+0-grams: [(), (), (), (), (), ()]
